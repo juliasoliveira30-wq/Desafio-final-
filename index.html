@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Oráculo do Zodíaco</title>
+
+ 
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-black text-white flex items-center justify-center h-screen">
+
+    <div class="bg-gray-900 p-8 rounded-xl shadow-xl text-center w-96">
+
+        <h1 class="text-3xl font-bold text-yellow-400 mb-6">
+            🔮 Oráculo do Zodíaco
+        </h1>
+
+        
+        <input type="number" id="day" placeholder="Dia"
+            class="w-full p-2 mb-3 rounded text-black">
+
+       
+        <select id="month" class="w-full p-2 mb-4 rounded text-black">
+            <option value="">Selecione o mês</option>
+            <option value="1">Janeiro</option>
+            <option value="2">Fevereiro</option>
+            <option value="3">Março</option>
+            <option value="4">Abril</option>
+            <option value="5">Maio</option>
+            <option value="6">Junho</option>
+            <option value="7">Julho</option>
+            <option value="8">Agosto</option>
+            <option value="9">Setembro</option>
+            <option value="10">Outubro</option>
+            <option value="11">Novembro</option>
+            <option value="12">Dezembro</option>
+        </select>
+
+       
+        <button onclick="calculateSign()"
+            class="bg-yellow-500 hover:bg-yellow-600 text-black font-bold py-2 px-4 rounded w-full">
+            Descobrir
+        </button>
+
+       
+        <div id="result" class="mt-6 hidden"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
